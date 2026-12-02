@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Remove unused RBAC permissions for the deprecated `aadpodidentity.k8s.io` API group (`AzureIdentity`, `AzureIdentityBinding`).
+
 ## [0.8.3] - 2026-11-19
 
 ### Fixed

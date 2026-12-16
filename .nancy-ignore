@@ -1,5 +1,2 @@
-CVE-2024-51744 until=2026-11-06 # github.com/golang-jwt/jwt/v4@v4.5.0
-CVE-2025-30204 until=2026-11-06 # github.com/golang-jwt/jwt/v4@v4.5.0
-CVE-2026-44503 until=2026-11-06 # github.com/microsoft/kiota-http-go@v1.5.4
-CVE-2026-81870 until=2026-11-06 # go.opentelemetry.io/otel@v1.44.0
-CVE-2026-84445 until=2026-11-06 # google.golang.org/grpc@v1.83.1
+CVE-2026-124275 until=2027-01-15 # k8s.io/client-go@v0.37.2 since=2026-12-16
+CVE-2026-126533 until=2027-01-15 # k8s.io/client-go@v0.37.2 since=2026-12-16

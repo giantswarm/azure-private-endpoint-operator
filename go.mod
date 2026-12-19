@@ -15,9 +15,9 @@ require (
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
-	sigs.k8s.io/cluster-api v1.15.0
-	sigs.k8s.io/cluster-api-provider-azure v1.28.1
-	sigs.k8s.io/cluster-api/api v1.15.0
+	sigs.k8s.io/cluster-api v1.15.1
+	sigs.k8s.io/cluster-api-provider-azure v1.29.0
+	sigs.k8s.io/cluster-api/api v1.15.1
 	sigs.k8s.io/controller-runtime v0.25.3
 )
 
@@ -103,7 +103,7 @@ require (
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect

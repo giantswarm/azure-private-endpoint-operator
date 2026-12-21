@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Update the Kubernetes modules to v0.37.4 and `golang.org/x/net` to v0.64.0, to fix known vulnerabilities.
+
 ### Removed
 
 - Remove unused RBAC permissions for the deprecated `aadpodidentity.k8s.io` API group (`AzureIdentity`, `AzureIdentityBinding`).

@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Update the Kubernetes modules to v0.37.4 and `golang.org/x/net` to v0.64.0, to fix known vulnerabilities.
+- Install the Ginkgo CLI at the version in `go.mod` instead of `@latest`, as Ginkgo CLI v2.39 hangs on the parallel unit test run with the v2.34 library.
 
 ### Removed
 

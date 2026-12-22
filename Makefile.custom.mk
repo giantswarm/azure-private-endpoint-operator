@@ -157,9 +157,11 @@ $(ENVTEST): $(LOCALBIN)
 	test -s $(LOCALBIN)/setup-envtest || GOBIN=$(LOCALBIN) go install sigs.k8s.io/controller-runtime/tools/setup-envtest@latest
 
 GINKGO = $(shell pwd)/bin/ginkgo
+# The CLI must match the library in go.mod, as a newer CLI can hang on the parallel run.
+GINKGO_VERSION ?= $(shell go list -m -f '{{.Version}}' github.com/onsi/ginkgo/v2)
 .PHONY: ginkgo
 ginkgo: ## Download ginkgo locally if necessary.
-	$(call go-get-tool,$(GINKGO),github.com/onsi/ginkgo/v2/ginkgo@latest)
+	$(call go-get-tool,$(GINKGO),github.com/onsi/ginkgo/v2/ginkgo@$(GINKGO_VERSION))
 
 MOCKGEN_BIN = mockgen
 MOCKGEN = $(shell pwd)/bin/$(MOCKGEN_BIN)-$(MOCKGEN_VER)
